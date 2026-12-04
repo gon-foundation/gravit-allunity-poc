@@ -13,7 +13,13 @@ run:
 cross:
 	$(PY) -m cross_verification.run
 
+agents:
+	$(PY) -m agent_payments.run
+
+agents-llm:
+	$(PY) -m agent_payments.run http://127.0.0.1:8080 "Qwen2.5-3B-Instruct Q4_K_M (llama.cpp b1b770d9, greedy)"
+
 test:
 	$(PY) -m pytest -q
 
-.PHONY: setup run cross test
+.PHONY: setup run cross agents agents-llm test

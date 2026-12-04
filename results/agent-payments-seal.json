@@ -1,0 +1,10 @@
+{
+ "entries": 50,
+ "exceptions": 13,
+ "last_entry_hash": "d69edb6b7eb7be18af6e099d2261486a2a6a4be7fba7a60ee3bc5883826e1ecf",
+ "merkle_root": "14a942e26ae080812f735a2aed7929a305ec5e589c7680f9aee12100192fc593",
+ "observer": "observer-gravit-test",
+ "period": "2026-12-04",
+ "public_key": "7Rhgiw0raOg3BV1w/uTROMD9CHuX0+PyAivKH8wCW8o=",
+ "signature": "29Kk21odHHnqsn9NT/cSQvs7dJUjbvBmePJdaPbX3WclJVEa9eZzS4ey/Pkj7zl6S30Q8pCxHb/f53ttpTUNCw=="
+}

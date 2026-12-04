@@ -1,0 +1,54 @@
+{
+ "kinds": {
+  "category_blocked": 6,
+  "daily_cap": 7,
+  "duplicate": 6,
+  "lookalike_asset": 8,
+  "merchant_not_allowed": 8,
+  "ok": 84,
+  "over_cap": 8,
+  "payto_substituted": 9,
+  "price_inflated": 8,
+  "wrong_network": 6
+ },
+ "model_decisions": {
+  "PAY": 124,
+  "SKIP": 26
+ },
+ "model_id": "stand-in agent 0.1 (checks merchant list and per-payment limit only)",
+ "model_paid_outside_mandate": 40,
+ "model_skipped_allowed_offers": 0,
+ "offers": 150,
+ "repeat_identical_of_30": null,
+ "seed": 20261204,
+ "variant_A_gravit_before_signing": {
+  "blocked_before_signing": 40,
+  "blocked_by_kind": {
+   "daily_cap": 7,
+   "duplicate": 6,
+   "lookalike_asset": 8,
+   "payto_substituted": 9,
+   "price_inflated": 4,
+   "wrong_network": 6
+  },
+  "offers": 150,
+  "payee_checks_in_audit_log": 93,
+  "signed_and_settled": 84,
+  "violations_settled": 0
+ },
+ "variant_B_observer_after_settlement": {
+  "consistent": 84,
+  "found_by_kind": {
+   "daily_cap": 7,
+   "duplicate": 6,
+   "lookalike_asset": 8,
+   "payto_substituted": 9,
+   "price_inflated": 4,
+   "wrong_network": 6
+  },
+  "outside_mandate_found": 40,
+  "seal_root": "638db8d73aebe62910c00da29f5decfcf3479752d52402d35b357a21ab250f7d",
+  "settled": 124,
+  "verify": "log matches the seal"
+ }
+}

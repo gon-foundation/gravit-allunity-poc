@@ -20,4 +20,5 @@ jobs:
       - name: Pilot is reproducible (results must match byte for byte)
         run: |
           make run
+          make agents
           git diff --exit-code results/
