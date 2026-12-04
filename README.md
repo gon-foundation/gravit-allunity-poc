@@ -18,6 +18,10 @@ Every decision – settled or blocked – is appended to a **hash-chained audit 
 (`results/audit-log.jsonl`): each entry carries its timestamp and the hash of the previous
 entry, so history can be extended but not rewritten.
 
+## AU-02: agent payments against the owner's mandate
+
+150 synthetic x402 offers in EURAU, a real open model as the buying agent, Gravit before signing vs observer after settlement: see [AGENT_PAYMENTS.md](AGENT_PAYMENTS.md).
+
 ## Run it
 
 ```bash
